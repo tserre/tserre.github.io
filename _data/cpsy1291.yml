@@ -120,6 +120,8 @@ lectures:
     theme: 3
     title: "Building & probing a language model"
     topics: "The transformer block; training & sampling; induction heads & lesions"
+    slides: "https://serre-lab.github.io/CPSY1291-2026/slides/L16_language-model.html"
+    text: "https://serre-lab.github.io/CPSY1291-2026/slides/L16_language-model-reading.html"
   - n: 17
     date: 2026-11-17
     theme: 3
