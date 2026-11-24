@@ -16,7 +16,7 @@
 
     <header class="site-header" role="banner">
       <div class="site-header__inner">
-        <img class="portrait" src="https://vivo.brown.edu/profile-images/a20/107/457/8fe/466/2b8/4d3/698/9fd/411/55/tserre_photo_.jpeg" alt="Portrait of Thomas Serre" width="168" height="168">
+        <img class="portrait" src="{{ '/assets/img/thomas-serre.webp' | relative_url }}" alt="Portrait of Thomas Serre" width="168" height="168">
         <div>
           {% if page.url == "/" %}<h1 class="site-title">{{ site.title }}</h1>{% else %}<p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>{% endif %}
           <p class="site-role">Thomas J. Watson, Sr. Professor of Science · Brown University</p>
