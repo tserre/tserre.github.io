@@ -1,14 +1,11 @@
 /* Personal site theme, derived from the CPSY 1291 course theme
    (~/Work/teaching/cpsy1291/2026/slides/template/cpsy1291.css):
-   warm paper, slate ink, sienna emphasis, Brown title band, Poppins + Lora.
+   warm paper, slate ink, sienna emphasis, Brown title band.
+   Type: Adobe Garamond Pro body (Adobe Fonts web project hhr8qbn, loaded in the
+   layouts) and Instrument Sans headings and navigation (self-hosted).
    Contrast on --bg: body 9.8:1, link 5.1:1, muted 4.7:1. */
 
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/poppins/Poppins-400.woff2") format("woff2"); }
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/poppins/Poppins-500.woff2") format("woff2"); }
-@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/poppins/Poppins-600.woff2") format("woff2"); }
-@font-face { font-family: "Lora"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/lora/Lora-400.woff2") format("woff2"); }
-@font-face { font-family: "Lora"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/lora/Lora-400-italic.woff2") format("woff2"); }
-@font-face { font-family: "Lora"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/lora/Lora-600.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/instrument-sans/InstrumentSans-latin-var.woff2") format("woff2"); }
 
 :root {
   --bg: #FAF9F5;
@@ -24,8 +21,8 @@
   --on-fill-dim: #D8C7B8;
   --gold: #FFC72C;
   --focus: #0969da;
-  --sans: "Poppins", system-ui, sans-serif;
-  --serif: "Lora", Georgia, serif;
+  --sans: "Instrument Sans", system-ui, sans-serif;
+  --serif: "adobe-garamond-pro", Garamond, Georgia, serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
@@ -39,8 +36,8 @@ body {
   background: var(--bg);
   color: var(--body);
   font-family: var(--serif);
-  font-size: 1.0625rem;
-  line-height: 1.7;
+  font-size: 1.2rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -131,7 +128,7 @@ main h3 { font-size: 1.15rem; margin: 2.25rem 0 0.6rem; }
 main > h2:first-child, main > section:first-child > h2:first-child { margin-top: 0; }
 
 p { margin: 0 0 1.1rem; }
-.lede { font-size: 1.125rem; }
+.lede { font-size: 1.28rem; }
 
 .funding { font-size: 0.95rem; font-style: italic; color: var(--muted); }
 .funding a { font-style: normal; }
