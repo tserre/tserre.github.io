@@ -5,7 +5,7 @@
    layouts) and Instrument Sans headings and navigation (self-hosted).
    Contrast on --bg: body 9.8:1, link 5.1:1, muted 4.7:1. */
 
-@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/instrument-sans/InstrumentSans-latin-var.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; src: url("../fonts/instrument-sans/InstrumentSans-latin-var.woff2") format("woff2"); }
 
 :root {
   --bg: #FAF9F5;
@@ -36,6 +36,7 @@ body {
   background: var(--bg);
   color: var(--body);
   font-family: var(--serif);
+  font-stretch: 92%; /* Instrument Sans only; Garamond has no width axis */
   font-size: 1.2rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
