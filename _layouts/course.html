@@ -34,11 +34,6 @@
           <p class="course-kicker">{{ page.course_code }} · {{ page.term }} · Brown University</p>
           <h1 class="site-title">{{ page.course_name }}</h1>
           <p class="site-role">Thomas Serre · Cognitive &amp; Psychological Sciences and Computer Science</p>
-          <ul class="header-links">
-            <li><a href="{{ '/' | relative_url }}">Thomas Serre</a></li>
-            <li><a href="https://serre.lab.brown.edu/">Serre lab</a></li>
-            {% for l in page.header_links %}<li><a href="{{ l.url }}">{{ l.title }}</a></li>{% endfor %}
-          </ul>
         </div>
       </div>
     </header>

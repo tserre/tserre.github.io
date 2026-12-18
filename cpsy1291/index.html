@@ -10,8 +10,6 @@ sections:
   - { id: about, title: About }
   - { id: lectures, title: Lectures }
   - { id: notes, title: Notes }
-header_links:
-  - { title: "All course materials", url: "https://serre-lab.github.io/CPSY1291-2026/" }
 copyright: 'Slides and notes © 2026 Thomas Serre, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may reuse and adapt them with credit. Figures from published papers belong to their authors and publishers and are not covered by this license.'
 ---
 <section aria-labelledby="about">
@@ -29,6 +27,10 @@ copyright: 'Slides and notes © 2026 Thomas Serre, licensed under <a href="https
 <section aria-labelledby="lectures">
 <h2 id="lectures">Lectures</h2>
 {% assign lectures = site.data.cpsy1291.lectures %}
+
+<ol class="topic-index" start="0">
+{% for lec in lectures %}<li><a href="#l{{ lec.n }}">{{ lec.title }}</a></li>
+{% endfor %}</ol>
 {% assign intro = lectures | where: "theme", 0 %}
 {% for lec in intro %}
 <h3 id="l{{ lec.n }}"><span class="when">Lecture {{ lec.n }} · {{ lec.date | date: "%b %-d" }}</span>{{ lec.title }}</h3>
