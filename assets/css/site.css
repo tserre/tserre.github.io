@@ -151,13 +151,6 @@ a.entry-title:hover { color: var(--accent); text-decoration: underline; text-dec
 .entry-meta i { font-style: italic; color: var(--accent); }
 .entry-text { font-size: 1rem; margin: 0.45rem 0 0; }
 
-/* Talk videos: a compact preview, capped in width; the height follows the
-   width so the 16:9 aspect ratio is kept on every screen size. */
-.video {
-  display: block; width: 100%; max-width: 24rem; height: auto; aspect-ratio: 16 / 9; border: 0;
-  border-radius: 6px; margin-top: 0.9rem; background: var(--rule);
-}
-
 /* ---------- Course pages (CPSY 1291, CPSY 1950) ---------- */
 .course-header .site-header__inner { padding-bottom: 2.25rem; }
 .course-header .site-header__inner > div { grid-column: 2; }
@@ -213,5 +206,5 @@ a.entry-title:hover { color: var(--accent); text-decoration: underline; text-dec
 }
 
 @media print {
-  .section-nav, .social-icons, .video, .skip-link { display: none; }
+  .section-nav, .social-icons, .skip-link { display: none; }
 }
