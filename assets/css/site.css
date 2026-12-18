@@ -103,8 +103,8 @@ code, pre, kbd, samp { font-family: var(--mono); font-size: 0.95em; }
   font-family: var(--serif); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none;
 }
 .section-nav a:hover { color: var(--accent); }
-.site-header:not(.course-header) + .section-nav ul { padding-left: 14rem; }
-@media (max-width: 48rem) { .site-header:not(.course-header) + .section-nav ul { padding-left: 1.25rem; } }
+.section-nav ul { padding-left: 14rem; }
+@media (max-width: 48rem) { .section-nav ul { padding-left: 1.25rem; } }
 
 /* ---------- Main column ---------- */
 main { max-width: 49rem; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
@@ -118,18 +118,18 @@ main h2 {
 }
 main h3 { font-size: 1.2rem; margin: 2.25rem 0 0.6rem; }
 
-/* Home page: section names sit in a left margin column. */
-main:not(.course) { max-width: 62rem; }
-main:not(.course) > section { display: grid; grid-template-columns: 10rem minmax(0, 1fr); column-gap: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1.6rem; margin-top: 3rem; }
-main:not(.course) > section:first-child { border-top: 0; margin-top: 0; padding-top: 0; }
-main:not(.course) > section > * { grid-column: 2; }
-main:not(.course) > section > h2 {
+/* Section names sit in a left margin column (home and course pages). */
+main { max-width: 62rem; }
+main > section { display: grid; grid-template-columns: 10rem minmax(0, 1fr); column-gap: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1.6rem; margin-top: 3rem; }
+main > section:first-child { border-top: 0; margin-top: 0; padding-top: 0; }
+main > section > * { grid-column: 2; }
+main > section > h2 {
   grid-column: 1; grid-row: 1 / span 60; align-self: start; position: sticky; top: 4.5rem;
   margin: 0; padding: 0; border: 0; font-size: 1.35rem; line-height: 1.2;
 }
 @media (max-width: 48rem) {
-  main:not(.course) > section { display: block; }
-  main:not(.course) > section > h2 { position: static; margin-bottom: 1rem; }
+  main > section { display: block; }
+  main > section > h2 { position: static; margin-bottom: 1rem; }
 }
 main > h2:first-child, main > section:first-child > h2:first-child { margin-top: 0; }
 
@@ -157,38 +157,39 @@ a.entry-title:hover { color: var(--accent); text-decoration: underline; text-dec
 }
 
 /* ---------- Course pages (CPSY 1291, CPSY 1950) ---------- */
-.course-header + .section-nav ul { max-width: 49rem; }
-.course-header .site-header__inner { max-width: 49rem; grid-template-columns: 1fr; padding: 2.75rem 1.5rem 2.25rem; }
-.course-kicker { font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.6rem; }
+.course-header .site-header__inner { padding-bottom: 2.25rem; }
+.course-header .site-header__inner > div { grid-column: 2; }
+.course-kicker { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--accent); margin: 0 0 0.4rem; }
 .course-header .header-links { margin: 0.9rem 0 0; }
 
-.course h3 { scroll-margin-top: 4.5rem; }
-.course h3 .when { display: block; font-family: var(--serif); font-size: 0.85rem; color: var(--muted); margin-bottom: 0.15rem; }
-.course h4 {
-  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
-  color: var(--muted); margin: 1.25rem 0 0.4rem;
-}
+/* Course units (lectures in CPSY 1291, topics in CPSY 1950) share one pattern:
+   a thin rule, an italic sienna kicker, a title, then plain Garamond detail. */
+.course h3 { font-size: 1.2rem; margin: 1.75rem 0 0.3rem; scroll-margin-top: 4.5rem; }
+.course h3 .when { display: block; font-style: italic; font-weight: 400; font-size: 1rem; color: var(--muted); margin-bottom: 0.1rem; }
+.course h4 { font-size: 1.05rem; font-style: italic; font-weight: 400; color: var(--muted); margin: 1.25rem 0 0.4rem; }
 .course ul.refs { list-style: none; padding: 0; margin: 0 0 0.75rem; }
-.course ul.refs li { padding-left: 1rem; text-indent: -1rem; margin: 0 0 0.45rem; line-height: 1.55; font-size: 1rem; }
-.course ul.refs li i { font-style: italic; }
-.course .slides { font-family: var(--serif); font-size: 0.95rem; margin: 0.25rem 0 0.5rem; }
+.course ul.refs li { margin: 0 0 0.45rem; line-height: 1.55; }
+.course .slides { font-size: 1rem; margin: 0.25rem 0 0.5rem; }
 .course .part {
-  font-family: var(--serif); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
-  color: var(--accent); margin: 3rem 0 0; padding-top: 1rem; border-top: 1px solid var(--ink);
+  margin: 3rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  font-style: italic; font-size: 1.1rem; color: var(--accent);
 }
-.course .part span { display: block; text-transform: none; letter-spacing: 0; font-size: 1.4rem; color: var(--ink); margin-top: 0.2rem; }
+.course .part span { display: block; font-style: normal; font-size: 1.45rem; color: var(--ink); line-height: 1.3; margin-top: 0.1rem; }
 .course .part + h3 { margin-top: 1.25rem; }
-.course .theme { font-family: var(--serif); font-style: italic; color: var(--muted); font-weight: 400; font-size: 0.95rem; }
-.course .topic-index { columns: 2; column-gap: 2rem; padding-left: 1.4rem; margin: 0 0 1rem; font-family: var(--serif); font-size: 0.95rem; }
+.course .topic-index { columns: 2; column-gap: 2rem; padding-left: 1.4rem; margin: 0 0 1rem; }
 .course .topic-index li { margin: 0 0 0.35rem; break-inside: avoid; }
-.course .topic { border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 0.25rem; }
-.course .topic h3 { font-size: 1.3rem; margin: 1.5rem 0 0.4rem; }
-.course .topic-summary { color: var(--body); margin: 0 0 0.5rem; }
+.course .topic-index a, .course .topic-index a:visited { text-decoration: none; }
+.course .topic-index a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.course .topic { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1.25rem; }
+.course .topic h3 { font-size: 1.45rem; font-weight: 400; margin: 0 0 0.4rem; }
+.course .topic-summary { margin: 0 0 0.5rem; }
 .course ul.papers { list-style: none; padding: 0; margin: 0 0 0.5rem; }
-.course ul.papers li { margin: 0 0 0.8rem; line-height: 1.45; }
-.course ul.papers a { display: block; font-size: 1rem; }
-.course ul.papers span { display: block; font-size: 0.9rem; color: var(--muted); }
-.course .paper-theme { font-family: var(--serif); font-size: 0.9rem; font-weight: 600; color: var(--ink); margin: 1rem 0 0.5rem; }
+.course ul.papers li { margin: 0 0 0.65rem; line-height: 1.35; }
+.course ul.papers a, .course ul.papers a:visited { display: block; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.course ul.papers a:hover { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent); }
+.course ul.papers span { display: block; font-size: 1rem; color: var(--muted); }
+.course ul.papers i { color: var(--accent); }
+.course .paper-theme { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin: 1rem 0 0.4rem; }
 @media (max-width: 640px) { .course .topic-index { columns: 1; } }
 .site-footer .copyright { max-width: 46rem; margin: 0 auto 0.75rem; }
 

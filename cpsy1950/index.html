@@ -27,7 +27,7 @@ sections:
 
 {% for t in site.data.cpsy1950.topics %}
 <div class="topic">
-<h3 id="{{ t.id }}">{{ t.title }}</h3>
+<h3 id="{{ t.id }}"><span class="when">Topic {{ forloop.index }}</span>{{ t.title }}</h3>
 <p class="topic-summary">{{ t.summary }}</p>
 
 <h4>Required reading</h4>
