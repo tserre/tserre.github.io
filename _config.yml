@@ -12,7 +12,9 @@ defaults:
 exclude:
   - handoffs/
   - README.md
+  - AGENTS.md
   - CLAUDE.md
+  - vendor/
   - AGENT_TASK.md
   - distilled_memory.md
   - memory/

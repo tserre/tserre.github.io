@@ -9,7 +9,6 @@ vendor/
 
 # OS
 .DS_Store
-_site/
 
 # Office temp files
 ~$*
