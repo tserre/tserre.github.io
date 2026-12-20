@@ -34,7 +34,7 @@ copyright: 'Slides and notes © 2026 Thomas Serre, licensed under <a href="https
 {% assign intro = lectures | where: "theme", 0 %}
 {% for lec in intro %}
 <h3 id="l{{ lec.n }}"><span class="when">Lecture {{ lec.n }} · {{ lec.date | date: "%b %-d" }}</span>{{ lec.title }}</h3>
-{% if lec.slides %}<p class="slides"><a href="{{ lec.slides }}">Slides</a>{% if lec.text %} · <a href="{{ lec.text }}">Text version</a>{% endif %}</p>{% endif %}
+{% if lec.slides %}<p class="slides"><a href="{{ lec.slides }}">Slides<span class="sr-only"> for lecture {{ lec.n }} — {{ lec.title | escape }}</span></a>{% if lec.text %} · <a href="{{ lec.text }}">Text version<span class="sr-only"> for lecture {{ lec.n }} — {{ lec.title | escape }}</span></a>{% endif %}</p>{% endif %}
 {% endfor %}
 {% for theme in site.data.cpsy1291.themes %}
 <p class="part">Theme {{ theme.n }}<span>{{ theme.title }}</span></p>
@@ -42,7 +42,7 @@ copyright: 'Slides and notes © 2026 Thomas Serre, licensed under <a href="https
 {% for lec in in_theme %}
 <h3 id="l{{ lec.n }}"><span class="when">Lecture {{ lec.n }} · {{ lec.date | date: "%b %-d" }}</span>{{ lec.title }}</h3>
 {% if lec.topics %}<p>{{ lec.topics }}</p>{% endif %}
-{% if lec.slides %}<p class="slides"><a href="{{ lec.slides }}">Slides</a>{% if lec.text %} · <a href="{{ lec.text }}">Text version</a>{% endif %}</p>{% endif %}
+{% if lec.slides %}<p class="slides"><a href="{{ lec.slides }}">Slides<span class="sr-only"> for lecture {{ lec.n }} — {{ lec.title | escape }}</span></a>{% if lec.text %} · <a href="{{ lec.text }}">Text version<span class="sr-only"> for lecture {{ lec.n }} — {{ lec.title | escape }}</span></a>{% endif %}</p>{% endif %}
 {% endfor %}
 {% endfor %}
 </section>

@@ -152,6 +152,18 @@ a.entry-title:hover { color: var(--accent); text-decoration: underline; text-dec
 .entry-text { font-size: 1rem; margin: 0.45rem 0 0; }
 
 /* ---------- Course pages (CPSY 1291, CPSY 1950) ---------- */
+.course-page { overflow-wrap: anywhere; }
+.course-page .site-header__inner > div { min-width: 0; }
+.course-page .skip-link:not(:focus) { transform: translateY(-100%); }
+.course-page .section-nav a:focus-visible { outline-offset: -3px; }
+.course-page main a { scroll-margin-block-start: 5rem; }
+@media (max-width: 48rem) {
+  .course-page .course-header .site-header__inner { grid-template-columns: minmax(0, 1fr); }
+  .course-page .course-header .site-header__inner > div { grid-column: 1; }
+  .course-page .section-nav { position: static; }
+  .course-page .section-nav ul { flex-wrap: wrap; overflow: visible; }
+  .course-page .section-nav li { min-width: 0; max-width: 100%; }
+}
 .course-header .site-header__inner { padding-bottom: 2.25rem; }
 .course-header .site-header__inner > div { grid-column: 2; }
 .course-kicker { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--accent); margin: 0 0 0.4rem; }
